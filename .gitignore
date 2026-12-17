@@ -1,5 +1,6 @@
 node_modules/
 .night-shift/
+.night-shift-demo/
 runs/
 *.log
 .env
