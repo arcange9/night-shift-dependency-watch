@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "repo": "/tmp/target-repo",
+  "hours": 0.05,
+  "dryRun": true,
+  "startedAt": "2026-12-17T19:45:16.117Z",
+  "updatedAt": "2026-12-17T19:45:24.167Z",
+  "phase": "complete",
+  "plan": [
+    {
+      "name": "lodash",
+      "from": "4.17.0",
+      "to": "4.18.1",
+      "kind": "minor"
+    }
+  ],
+  "completed": [
+    "lodash"
+  ],
+  "skipped": [],
+  "failed": [],
+  "current": null,
+  "approvals": [],
+  "timeline": [
+    {
+      "at": "2026-12-17T19:45:16.640Z",
+      "event": "start lodash"
+    },
+    {
+      "at": "2026-12-17T19:45:23.366Z",
+      "event": "start lodash"
+    },
+    {
+      "at": "2026-12-17T19:45:24.167Z",
+      "event": "done lodash"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "night-shift-dependency-watch",
+  "version": "1.0.0",
+  "description": "AI agents that update your dependencies overnight: build with Tirion, run on Omega, merge only when SonarQube passes.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Mukamyi Izere Arcange",
+  "scripts": {
+    "start": "node src/night-shift.mjs run",
+    "resume": "node src/night-shift.mjs resume",
+    "status": "node src/night-shift.mjs status",
+    "report": "node src/night-shift.mjs report",
+    "demo": "bash scripts/demo-pull-the-plug.sh",
+    "test": "node --test test/",
+    "build": "node --check src/night-shift.mjs && node --check src/tools.mjs && node --check src/workflow.mjs && node --check src/agents.mjs && node --check src/report.mjs && node --check src/state.mjs && node --check src/runlog.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.5.0",
+    "@future-agi/omega-memory": "^1.5.0",
+    "@future-agi/omega-sdk": "^1.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.night-shift/
+runs/
+*.log
+.env
+.DS_Store
